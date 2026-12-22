@@ -3,11 +3,11 @@ const PORTFOLIO = {
   "name": "Rahil Mehta",
   "role": "SoftwareEngineer",
   "greeting": "// Hello, World! — Welcome to my workspace.",
-  "bio": "Backend systems engineer specializing in REST API testing, large-scale automation, and reproducible research infrastructure.",
+  "bio": "Software and applied AI engineer: backend systems, LLM pipelines, and testing tools. First author of Defects4REST (ICSE 2026).",
   "resume": "documents/resume.pdf",
   "avatar": "img/about.jpeg",
   "about": {
-    "whoami": "A Software Engineer with a background in high-throughput backend systems and empirical software engineering research. I created Defects4REST, a benchmark of 110 reproducible real-world REST API defects across 12 containerized projects, built from 607 candidate issues in 50 open-source projects and published at ICSE 2026. I've also built production systems processing 250K+ alerts/second.",
+    "whoami": "A software engineer working across backend systems and applied AI, with an M.S. in Computer Science from Oregon State. I created Defects4REST, a benchmark of 110 reproducible real-world REST API defects across 12 containerized projects, drawn from 607 confirmed defects in 51 open-source projects and published at ICSE 2026. Before that, I was the sole developer of an engine handling 250K+ alerts/second for a major Indian bank.",
     "mission": "I believe reliable software starts with rigorous testing and empirical evidence, not assumptions. Whether it's backend infrastructure or research tooling, I focus on building systems that are reproducible, verifiable, and built to reveal their own failure modes before users do.",
     "education": {
       "degree": "M.S. Computer Science",
@@ -33,10 +33,24 @@ const PORTFOLIO = {
       "key": "frameworks",
       "items": [
         ".NET",
+        "ASP.NET Core",
         "FastAPI",
         "SwiftUI",
         "Entity Framework",
         "WPF"
+      ]
+    },
+    {
+      "key": "ai",
+      "items": [
+        "LLM agents",
+        "RAG",
+        "LLM evaluation",
+        "OpenAI API",
+        "LangChain",
+        "Ollama",
+        "MLX",
+        "ChromaDB"
       ]
     },
     {
@@ -64,21 +78,22 @@ const PORTFOLIO = {
       "key": "databases",
       "items": [
         "MongoDB",
-        "MSSQL",
-        "PostgreSQL"
+        "SQL Server"
       ]
     }
   ],
   "experience": [
     {
-      "hash": "0834c27",
+      "hash": "d2892d2",
       "title": "Applied AI Researcher (Graduate Assistant)",
       "company": "Oregon State University",
-      "period": "March 2024 – April 2026",
+      "period": "Jan 2024 – June 2026",
       "bullets": [
-        "Led development of Defects4REST (ICSE'26), enabling reproducible deployment and testing of real-world REST API defects; containerized 16 services (buggy + patched) with Docker.",
-        "Ran 600+ hours of large-scale REST testing campaigns on an HPC cluster using Bash/Python with Schemathesis, RESTler, EvoMaster, and AutoRestTest, executing millions of requests.",
-        "Triaged failures and quantified results by mining logs/HAR/test reports to compare tool effectiveness."
+        "Defects4REST: Mined 11,313 GitHub issues from 51 open-source projects and narrowed them to 607 confirmed REST API defects with a GPT-4.1-mini classifier plus manual review; packaged 110 as reproducible Docker deployments.",
+        "Defects4REST: Ran Schemathesis, RESTler, EvoMaster, and AutoRestTest on 30 defects over 600 HPC runs; they caught only 10%. Filed 6 issues with the tools' maintainers, including 3 crashes since fixed.",
+        "AIProbe: Built a pipeline generating 10,000 test setups per seed from XML specs, using Latin Hypercube Sampling.",
+        "AIProbe: Designed a deterministic, BFS-verified heuristic search oracle that separates agent defects from infeasible tasks.",
+        "AIProbe: Beat MDPFuzz and CureFuzz across five RL domains: up to 12x more anomalies found, state coverage up from 46% to 99.9%."
       ],
       "tech": [
         "Python",
@@ -97,8 +112,7 @@ const PORTFOLIO = {
       "company": "Oregon State University",
       "period": "Sept 2024 – March 2026",
       "bullets": [
-        "Graded assignments with strict rubric adherence, maintaining fairness and consistency across all students.",
-        "Mentored students on CI/CD workflows, code reviews, and debugging during weekly office hours."
+        "Acted as project manager for 10 undergraduate teams: ran weekly standups, cleared blockers, and coached test design."
       ],
       "tech": [
         "Git",
@@ -109,14 +123,15 @@ const PORTFOLIO = {
       ]
     },
     {
-      "hash": "464cf44",
+      "hash": "a4a7417",
       "title": "Software Engineer",
       "company": "Nerve Solutions (Early-Stage Startup)",
       "period": "Feb 2023 – Aug 2023",
       "bullets": [
-        "Designed and implemented a high-throughput .NET alert engine processing 250K+ alerts/second with user preferences, alert priority, and system load awareness.",
-        "Cut infrastructure costs by 33% by replacing legacy alert routing logic with a CPU- and memory-efficient algorithm.",
-        "Built a continuous backup pipeline and real-time monitoring tool with Slack/email alerts, reducing MTTR by 50%."
+        "Sole developer of a price-alert engine (C#, ASP.NET Core, MongoDB) handling 250K+ alerts/second for a major Indian bank.",
+        "Cut server costs 33% (three servers to two) with parallel processing and queues.",
+        "Designed alert ordering by system load and priority, and took the REST API from design through security review to launch.",
+        "Cut recovery time (MTTR) by 50% with real-time monitoring, Slack/email alerts, and continuous backups."
       ],
       "tech": [
         ".NET",
@@ -133,14 +148,13 @@ const PORTFOLIO = {
       "company": "Acty System India (Subsidiary of Acty System Japan)",
       "period": "May 2022 – Nov 2022",
       "bullets": [
-        "Built a console application to filter large text files using dynamically generated commands parsed from XML configurations.",
-        "Developed a Windows application for real-time, flicker-free 2D graphing with customizable features using double buffering and no external libraries.",
-        "Implemented core modules (login, password reset, CRUD) for an internal Employee Management System."
+        "Added a live 2D graphing feature to an existing in-house C#/WPF app with multithreading, async/await, and double buffering.",
+        "Built the login and CRUD backend features of the in-house employee-management system (Entity Framework, SQL)."
       ],
       "tech": [
         ".NET Framework",
         "WPF",
-        "MSSQL",
+        "SQL Server",
         "Entity Framework",
         "C#"
       ]
@@ -277,7 +291,7 @@ const PORTFOLIO = {
       "venue": "ICSE 2026 — Research Track · First Author",
       "title": "Defects4REST: A Benchmark of Real-World Defects to Enable Controlled Testing and Debugging Studies for REST APIs",
       "role": "Led benchmark design and implementation, built deployment + replication tooling, and ran empirical evaluation.",
-      "contribution": "Containerized 16 real-world REST API services (buggy + patched) with Docker, built CLI deployment tooling, authored the replication package, and ran 600+ hours of HPC testing campaigns evaluating four automated testing tools across 110 defects.",
+      "contribution": "Containerized 12 real-world REST API projects (buggy + patched versions) with Docker, built CLI deployment tooling, authored the replication package, and ran 600 HPC runs evaluating four automated testing tools on a 30-defect sample.",
       "links": [
         {
           "label": "Publication",
@@ -306,6 +320,11 @@ const PORTFOLIO = {
           "label": "Publication",
           "icon": "fa-solid fa-file-lines",
           "url": "https://ojs.aaai.org/index.php/AAAI-SS/article/view/36877"
+        },
+        {
+          "label": "Source Code",
+          "icon": "fa-brands fa-github",
+          "url": "https://github.com/ANSWER-OSU/AIProbe"
         }
       ]
     }
